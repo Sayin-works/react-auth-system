@@ -1,0 +1,89 @@
+/* Latar belakang full */
+.login-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Card transparan */
+.login-box {
+  width: 420px;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Input */
+.login-input {
+  width: 100%;          /* lebar penuh */
+  padding: 12px 15px;   /* jarak dalam input */
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  font-size: 15px;
+  outline: none;
+  margin-top: 5px;
+  box-sizing: border-box; /* memastikan padding tidak mempengaruhi lebar */
+}
+.login-input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Label */
+.login-label {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Tombol */
+/* Tombol login */
+.login-button {
+  width: 100%;          /* lebar sama dengan input */
+  padding: 13px;        /* jarak dalam tombol */
+  background: white;
+  color: #4f46e5;
+  font-weight: 600;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: 0.25s;
+  font-size: 16px;
+  margin-top: 20px;     /* jarak atas tombol */
+}
+
+.login-button:hover {
+  background: #f3f3f3;
+}
+
+/* Title */
+.login-title {
+  color: white;
+  font-size: 30px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Link */
+.login-small-text {
+  color: rgba(255, 255, 255, 0.7);
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.login-small-text span {
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
